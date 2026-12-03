@@ -20,7 +20,7 @@
     "require-dev": {
         "friendsofphp/php-cs-fixer": "^3.5",
         "pestphp/pest": "^v3.8.4 || v4.1.4",
-        "phpstan/phpstan": "^1.9",
+        "phpstan/phpstan": "^1.9 || ^2.0",
         "psr/http-message": "^2.0",
         "guzzlehttp/guzzle": "^7.8",
         "saloonphp/saloon": "^4.0",
